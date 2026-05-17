@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PremiumStore - Marketplace aplikasi premium original dengan harga terbaik. Lisensi resmi, garansi, dan pengiriman instan." />
+  <title>PremiumStore — Jual Aplikasi Premium Original & Terjangkau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2300d4ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M20 44V20h10c5 0 8 3 8 8s-3 8-8 8h-4v8z' fill='white'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">P</span>
+        <span>Premium<b>Store</b></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#produk">Produk</a>
+        <a href="#fitur">Keunggulan</a>
+        <a href="#harga">Paket</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-ghost" id="openCart" aria-label="Buka keranjang">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#produk" class="btn btn-primary hide-sm">Belanja Sekarang</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="badge">
+          <span class="dot"></span> Lisensi Original • Garansi Penuh
+        </span>
+        <h1>
+          Aplikasi <span class="grad">Premium</span> Original,
+          <br />Harga Bersahabat.
+        </h1>
+        <p class="lead">
+          Dapatkan akses ke ratusan aplikasi & layanan digital premium — dari kreatif,
+          produktivitas, streaming, hingga gaming. Pengiriman instan, garansi aktif,
+          dan dukungan 24/7.
+        </p>
+        <div class="hero-cta">
+          <a href="#produk" class="btn btn-primary btn-lg">
+            Lihat Katalog
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#harga" class="btn btn-outline btn-lg">Bandingkan Paket</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>50K+</b><span>Pelanggan Aktif</span></div>
+          <div><b>200+</b><span>Aplikasi Tersedia</span></div>
+          <div><b>4.9★</b><span>Rating Pelanggan</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="card-float card-1">
+          <div class="ic ic-purple">Ai</div>
+          <div>
+            <b>Adobe Creative Cloud</b>
+            <small>1 Tahun • Original</small>
+          </div>
+          <span class="tag">-45%</span>
+        </div>
+        <div class="card-float card-2">
+          <div class="ic ic-green">Sp</div>
+          <div>
+            <b>Spotify Premium</b>
+            <small>Akun Pribadi</small>
+          </div>
+          <span class="tag tag-green">Hot</span>
+        </div>
+        <div class="card-float card-3">
+          <div class="ic ic-red">Nf</div>
+          <div>
+            <b>Netflix 4K UHD</b>
+            <small>Garansi 30 hari</small>
+          </div>
+          <span class="tag tag-blue">New</span>
+        </div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST BAR ========== -->
+  <section class="trust">
+    <div class="container trust-inner">
+      <span>Dipercaya oleh tim & individu dari:</span>
+      <div class="brands">
+        <span>Tokopedia</span><span>Shopee</span><span>Gojek</span>
+        <span>Telkomsel</span><span>Bukalapak</span><span>BCA</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FITUR ========== -->
+  <section id="fitur" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Kenapa PremiumStore?</span>
+        <h2>Belanja aplikasi premium <span class="grad">tanpa drama</span>.</h2>
+        <p>Kami fokus pada keaslian produk, kecepatan pengiriman, dan dukungan after-sales yang nyata.</p>
+      </div>
+      <div class="grid features">
+        <div class="feature">
+          <div class="f-ic">⚡</div>
+          <h3>Pengiriman Instan</h3>
+          <p>Akun & lisensi otomatis terkirim ke email kamu dalam hitungan menit setelah pembayaran.</p>
+        </div>
+        <div class="feature">
+          <div class="f-ic">🛡️</div>
+          <h3>Garansi Penuh</h3>
+          <p>Setiap pembelian dilindungi garansi sesuai durasi paket. Akun bermasalah? Kami ganti.</p>
+        </div>
+        <div class="feature">
+          <div class="f-ic">💎</div>
+          <h3>100% Original</h3>
+          <p>Hanya menjual lisensi resmi dari publisher atau reseller terotorisasi — bukan crack.</p>
+        </div>
+        <div class="feature">
+          <div class="f-ic">💬</div>
+          <h3>Support 24/7</h3>
+          <p>Tim CS siap membantu via WhatsApp & email kapan pun kamu butuh, tanpa bot membingungkan.</p>
+        </div>
+        <div class="feature">
+          <div class="f-ic">💳</div>
+          <h3>Pembayaran Fleksibel</h3>
+          <p>QRIS, transfer bank, e-wallet (OVO, DANA, GoPay), kartu kredit — semua tersedia.</p>
+        </div>
+        <div class="feature">
+          <div class="f-ic">🔒</div>
+          <h3>Transaksi Aman</h3>
+          <p>Data & pembayaran kamu terenkripsi. Tidak ada data yang kami simpan tanpa izin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== KATALOG PRODUK ========== -->
+  <section id="produk" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Katalog Produk</span>
+        <h2>Pilih aplikasi premium <span class="grad">favoritmu</span>.</h2>
+        <p>Filter berdasarkan kategori, atau cari langsung produk yang kamu mau.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filters" id="filters">
+          <button class="chip active" data-filter="all">Semua</button>
+          <button class="chip" data-filter="kreatif">Kreatif</button>
+          <button class="chip" data-filter="produktivitas">Produktivitas</button>
+          <button class="chip" data-filter="streaming">Streaming</button>
+          <button class="chip" data-filter="gaming">Gaming</button>
+          <button class="chip" data-filter="developer">Developer</button>
+          <button class="chip" data-filter="ai">AI Tools</button>
+        </div>
+        <div class="search">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="searchInput" type="search" placeholder="Cari aplikasi…" />
+        </div>
+      </div>
+
+      <div class="grid products" id="products"></div>
+      <p class="empty" id="emptyState" hidden>Tidak ada produk yang cocok. Coba kata kunci lain.</p>
+    </div>
+  </section>
+
+  <!-- ========== HARGA / PAKET ========== -->
+  <section id="harga" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Paket Berlangganan</span>
+        <h2>Pilih paket yang <span class="grad">pas untukmu</span>.</h2>
+        <p>Hemat lebih banyak dengan paket bundling tahunan kami.</p>
+      </div>
+      <div class="grid pricing">
+        <div class="price-card">
+          <h3>Starter</h3>
+          <p class="muted">Cocok untuk pelajar & pengguna kasual.</p>
+          <div class="price"><span>Rp</span>49<small>K/bulan</small></div>
+          <ul>
+            <li>1 aplikasi premium</li>
+            <li>Garansi 30 hari</li>
+            <li>Support email</li>
+            <li>Pengiriman instan</li>
+          </ul>
+          <a href="#produk" class="btn btn-outline btn-block">Pilih Starter</a>
+        </div>
+        <div class="price-card featured">
+          <span class="ribbon">Paling Populer</span>
+          <h3>Pro</h3>
+          <p class="muted">Untuk freelancer & content creator.</p>
+          <div class="price"><span>Rp</span>149<small>K/bulan</small></div>
+          <ul>
+            <li>Hingga 4 aplikasi premium</li>
+            <li>Garansi penuh selama berlangganan</li>
+            <li>Support 24/7 via WhatsApp</li>
+            <li>Diskon 15% pembelian tambahan</li>
+            <li>Update lisensi otomatis</li>
+          </ul>
+          <a href="#produk" class="btn btn-primary btn-block">Pilih Pro</a>
+        </div>
+        <div class="price-card">
+          <h3>Business</h3>
+          <p class="muted">Untuk tim & UMKM yang scaling.</p>
+          <div class="price"><span>Rp</span>399<small>K/bulan</small></div>
+          <ul>
+            <li>Hingga 10 seat tim</li>
+            <li>Manajemen lisensi terpusat</li>
+            <li>Account manager dedikasi</li>
+            <li>Invoice & faktur pajak</li>
+            <li>Prioritas pengiriman</li>
+          </ul>
+          <a href="#produk" class="btn btn-outline btn-block">Pilih Business</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONI ========== -->
+  <section id="testimoni" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Cerita Pelanggan</span>
+        <h2>Mereka sudah <span class="grad">mempercayai</span> kami.</h2>
+      </div>
+      <div class="grid testimonials">
+        <figure class="testi">
+          <blockquote>"Beli Adobe CC di sini, langsung aktif dalam 5 menit. Garansi juga jelas. Recommended!"</blockquote>
+          <figcaption>
+            <div class="avatar" style="background:#7c5cff">RA</div>
+            <div><b>Rizky A.</b><span>UI Designer</span></div>
+            <span class="stars">★★★★★</span>
+          </figcaption>
+        </figure>
+        <figure class="testi">
+          <blockquote>"CS-nya responsif banget. Akun Netflix sempat error, langsung diganti tanpa ribet."</blockquote>
+          <figcaption>
+            <div class="avatar" style="background:#00b894">MN</div>
+            <div><b>Mira N.</b><span>Mahasiswa</span></div>
+            <span class="stars">★★★★★</span>
+          </figcaption>
+        </figure>
+        <figure class="testi">
+          <blockquote>"Langganan paket Business untuk tim 8 orang. Manajemen lisensi-nya rapi, hemat banyak."</blockquote>
+          <figcaption>
+            <div class="avatar" style="background:#ff6b6b">DP</div>
+            <div><b>Dimas P.</b><span>Founder Startup</span></div>
+            <span class="stars">★★★★★</span>
+          </figcaption>
+        </figure>
+        <figure class="testi">
+          <blockquote>"Harganya jauh lebih murah dibanding beli langsung, dan tetap original. Sudah repeat order 4×."</blockquote>
+          <figcaption>
+            <div class="avatar" style="background:#fdcb6e;color:#222">AS</div>
+            <div><b>Anisa S.</b><span>Content Creator</span></div>
+            <span class="stars">★★★★★</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section id="faq" class="section">
+    <div class="container faq-wrap">
+      <div class="section-head">
+        <span class="eyebrow">Pertanyaan Umum</span>
+        <h2>Yang sering <span class="grad">ditanyakan</span>.</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Apakah semua aplikasi 100% original?</summary>
+          <p>Ya. Kami hanya menjual lisensi resmi dari publisher atau reseller terotorisasi. Tidak ada produk crack atau hasil bypass.</p>
+        </details>
+        <details>
+          <summary>Berapa lama produk dikirim setelah pembayaran?</summary>
+          <p>Mayoritas produk dikirim otomatis dalam 1–10 menit ke email kamu. Untuk produk custom (lisensi enterprise), maksimal 1×24 jam kerja.</p>
+        </details>
+        <details>
+          <summary>Bagaimana jika akun saya bermasalah?</summary>
+          <p>Selama masih dalam masa garansi, kami akan mengganti akun atau memberikan refund penuh. Hubungi CS via WhatsApp dengan menyertakan invoice.</p>
+        </details>
+        <details>
+          <summary>Metode pembayaran apa saja yang didukung?</summary>
+          <p>QRIS, transfer bank (BCA, Mandiri, BNI, BRI), e-wallet (OVO, DANA, GoPay, ShopeePay), serta kartu kredit Visa/Mastercard.</p>
+        </details>
+        <details>
+          <summary>Apakah bisa request aplikasi yang tidak ada di katalog?</summary>
+          <p>Bisa! Kirim nama aplikasi & durasi yang kamu butuhkan ke WhatsApp kami. Tim akan cek ketersediaan dan kirim penawaran khusus.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-section">
+    <div class="container cta-inner">
+      <div>
+        <h2>Siap upgrade ke versi premium?</h2>
+        <p>Mulai dari Rp 25.000 — pengiriman instan & garansi penuh.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#produk" class="btn btn-primary btn-lg">Mulai Belanja</a>
+        <a href="https://wa.me/6281234567890" class="btn btn-outline btn-lg" target="_blank" rel="noopener">Chat WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark">P</span>
+          <span>Premium<b>Store</b></span>
+        </a>
+        <p>Marketplace aplikasi premium original Indonesia. Lisensi resmi, harga terbaik, garansi nyata.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="TikTok">TT</a>
+          <a href="#" aria-label="X / Twitter">X</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+      <div>
+        <h4>Produk</h4>
+        <ul>
+          <li><a href="#produk">Kreatif</a></li>
+          <li><a href="#produk">Produktivitas</a></li>
+          <li><a href="#produk">Streaming</a></li>
+          <li><a href="#produk">Gaming</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Perusahaan</h4>
+        <ul>
+          <li><a href="#fitur">Tentang</a></li>
+          <li><a href="#testimoni">Testimoni</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#">Karir</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Dukungan</h4>
+        <ul>
+          <li><a href="https://wa.me/6281234567890">WhatsApp</a></li>
+          <li><a href="mailto:halo@premiumstore.id">halo@premiumstore.id</a></li>
+          <li><a href="#">Kebijakan Privasi</a></li>
+          <li><a href="#">Syarat & Ketentuan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> PremiumStore. All rights reserved.</span>
+      <span>Dibuat dengan ❤️ di Indonesia</span>
+    </div>
+  </footer>
+
+  <!-- ========== CART DRAWER ========== -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-head">
+      <h3>Keranjang Kamu</h3>
+      <button class="icon-btn" id="closeCart" aria-label="Tutup">✕</button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <p class="muted center">Keranjang masih kosong.</p>
+    </div>
+    <div class="cart-foot">
+      <div class="cart-total">
+        <span>Total</span>
+        <b id="cartTotal">Rp 0</b>
+      </div>
+      <button class="btn btn-primary btn-block btn-lg" id="checkoutBtn">
+        Checkout via WhatsApp
+      </button>
+      <small class="muted center">Pembayaran dikonfirmasi oleh tim kami via WhatsApp.</small>
+    </div>
+  </aside>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <!-- ========== TOAST ========== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
